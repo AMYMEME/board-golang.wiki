@@ -1,22 +1,69 @@
-# UserAPI
+# User API
 
-## `/members`
-## `/members`
+## Get ALL members
+```http
+GET /members
+```
 
-# 
+## Get particular member by memberID
+```http
+GET /member/:id
+```
 
-r.GET("/members", api.GetAllMembers)
-	r.GET("/member/:id", api.GetMember)
-	r.DELETE("/member/:id", api.DeleteMember)
-	r.PUT("/member/:id", api.UpdateMember)
+## Delete particular member by memberID
+```http
+DELETE /member/:id
+```
 
-	r.GET("/posts", api.GetAllPosts)
-	r.POST("/post", api.AddPost)
-	r.GET("/post/:id", api.GetPost)
-	r.GET("/post/:id/comments", api.GetAllCommentsByPostId)
-	r.POST("/post/:id/comment", api.AddComment)
-	r.DELETE("/post/:id", api.DeletePost)
-	r.PUT("/post/:id", api.UpdatePost)
+## Update particular member by memberID
+```http
+PUT /member/:id
+```
 
-	r.DELETE("/comment/:id", api.DeleteComment)
-	r.PATCH("/comment/:id", api.UpdateComment)
+# Post + Comment API
+
+## Get ALL posts
+```http
+GET /posts
+```
+
+## Get particular post by postID
+```http
+GET /posts/:id
+```
+
+## Add particular post
+```http
+POST /post
+```
+
+## Delete particular post by postID
+```http
+DELETE /post/:id
+```
+
+## Update particular member by memberID
+```http
+PUT /member/:id
+```
+
+## Get ALL comments in particular post by postID
+```http
+GET /post/:id/comments
+```
+
+## Add comment in particular post by postID
+```http
+POST /post/:id/comment
+```
+
+## Delete particular comment by commentID
+```http
+DELETE /comment/:id
+```
+
+
+## Update particular comment by commentID
+```http
+PATCH /comment/:id
+```
